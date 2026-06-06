@@ -25,12 +25,3 @@ CREATE TABLE IF NOT EXISTS expenses (
   INDEX idx_category_id (category_id),
   INDEX idx_created_at (created_at)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
-
--- Seed categories
-INSERT INTO categories (name) VALUES
-  ('Food'),
-  ('Transport'),
-  ('Supplies'),
-  ('Entertainment'),
-  ('Utilities')
-ON DUPLICATE KEY UPDATE name=name;
