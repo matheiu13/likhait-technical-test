@@ -5,6 +5,8 @@ WORKDIR /app
 # Copy package files
 COPY package*.json ./
 
+RUN mkdir -p /deps && cp package*.json /deps/ && npm install --prefix /deps
+
 # Install dependencies
 RUN npm install
 
